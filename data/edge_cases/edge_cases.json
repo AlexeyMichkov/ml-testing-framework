@@ -1,0 +1,7 @@
+﻿[
+  {"description": "Пустой текст", "input": "", "expected_status": 400},
+  {"description": "Только пробелы", "input": "   ", "expected_status": 400},
+  {"description": "Очень длинный текст", "input": "aaaaaaaaaa", "expected_status": 400},
+  {"description": "Спецсимволы", "input": "@#$%^&*()", "expected_status": 200},
+  {"description": "Эмодзи", "input": "🤒🤕", "expected_status": 200}
+]

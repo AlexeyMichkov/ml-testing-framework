@@ -1,0 +1,11 @@
+services:
+  ml-service:
+    build: ./ml_service
+    ports:
+      - "8000:8000"
+
+  test-runner:
+    build: .
+    depends_on:
+      - ml-service
+    command: pytest tests/ -v

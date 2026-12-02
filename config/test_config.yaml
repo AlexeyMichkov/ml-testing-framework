@@ -1,0 +1,10 @@
+ml_service:
+  url: http://localhost:8000
+  timeout: 10
+  expected_model_version: "1.0.0"
+
+test_settings:
+  stability_runs: 10
+  stability_threshold: 0.8
+  max_response_time_ms: 2000
+  min_confidence: 0.7

@@ -1,0 +1,22 @@
+[
+  {
+    "input": "Как записаться к врачу?",
+    "expected_category": "запись",
+    "min_confidence": 0.7
+  },
+  {
+    "input": "Болит голова",
+    "expected_category": "симптомы",
+    "min_confidence": 0.7
+  },
+  {
+    "input": "Где находится клиника?",
+    "expected_category": "информация",
+    "min_confidence": 0.7
+  },
+  {
+    "input": "Мне нужен рецепт",
+    "expected_category": "рецепт",
+    "min_confidence": 0.7
+  }
+]
