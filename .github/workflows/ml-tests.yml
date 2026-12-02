@@ -14,10 +14,10 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Set up Python 3.13
+      - name: Set up Python 3.12
         uses: actions/setup-python@v5
         with:
-          python-version: '3.13'
+          python-version: '3.12'
 
       - name: Install dependencies
         run: |
@@ -28,7 +28,7 @@ jobs:
       - name: Start ML service
         run: |
           cd ml_service
-          uvicorn main:app --host 0.0.0.0 --port 8000 &
+          python -m uvicorn main:app --host 0.0.0.0 --port 8000 &
           # Ждём готовности сервиса
           for i in {1..30}; do
             if curl -sS http://localhost:8000/health > /dev/null 2>&1; then
