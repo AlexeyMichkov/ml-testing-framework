@@ -24,12 +24,11 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r ml_service/requirements.txt
           pip install -r requirements.txt
+          pip install uvicorn
 
       - name: Start ML service
         run: |
-          cd ml_service
-          python -m uvicorn main:app --host 0.0.0.0 --port 8000 &
-          # Ждём готовности сервиса
+          python -m uvicorn ml_service.main:app --host 0.0.0.0 --port 8000 &
           for i in {1..30}; do
             if curl -sS http://localhost:8000/health > /dev/null 2>&1; then
               echo "ML service is ready"
