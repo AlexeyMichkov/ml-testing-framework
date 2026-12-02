@@ -22,9 +22,8 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r ml_service/requirements.txt
+          pip install fastapi uvicorn pydantic
           pip install -r requirements.txt
-          pip install uvicorn
 
       - name: Start ML service
         run: |
