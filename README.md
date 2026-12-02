@@ -3,9 +3,7 @@
 ![CI](https://github.com/AlexeyMichkov/ml-testing-framework/actions/workflows/ml-tests.yml/badge.svg)
 
 Демонстрационный фреймворк для тестирования ML-компонентов...
-# ML Testing Framework — AI Medical Assistant
 
-Демонстрационный фреймворк для тестирования ML-компонентов на примере мок-сервиса
 «AI Medical Assistant». Покрывает **unit, integration, e2e, regression, stability и
 security** тестирование, включая специфику недетерминированных ML-систем.
 
